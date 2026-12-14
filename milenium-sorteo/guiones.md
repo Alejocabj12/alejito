@@ -1,6 +1,7 @@
 # Guiones · Sorteo de Fin de Año Milenium
 
-> **Etapa 1: para aprobar.** Nada se anima hasta que Alejo dé el OK.
+> **Aprobados por Alejo** con 3 ajustes (AIRE: gancho nuevo y llegada del charquito; PARLANTE: cumbia
+> original; TELE: partido sin equipos reales). Ya están aplicados abajo.
 
 **Cómo leer esto**
 - El bloque "Texto para ElevenLabs" va tal cual a Eleven v3 (marcas de emoción entre corchetes,
@@ -17,8 +18,10 @@
 
 ## 1 · TELE — "El penal"
 
-**Personaje:** Rubén, unos 55, bigote gris, panza, camiseta de fútbol genérica (verde lisa con un
-9, sin escudo), ojotas, mate en la mano. Sillón gastado con almohadón con flecos.
+**Personaje:** Rubén, unos 55, bigote gris, panza, camiseta lisa verde con un 9, **sin escudo ni
+marca**, ojotas, mate en la mano. Sillón gastado con almohadón con flecos.
+**Partido:** equipos inventados con camisetas lisas (uno rojo, otro celeste), sin escudos, sin nombres
+ni sponsors; el marcador de la tele dice solo `LOC 0 - 0 VIS · 90'`.
 **Premio:** Smart TV 65" · **Duración estimada:** 28 s
 
 ### Texto para ElevenLabs
@@ -41,7 +44,7 @@ Sábado veintiséis, dieciocho y treinta. ¡Y seguinos, que llegamos a los cinco
 | Seg | Tramo | Qué se ve | Voz / subtítulo |
 |---|---|---|---|
 | 0–2 | Gancho | Primerísimo plano de Rubén, la cara iluminada por la tele, gota de sudor, el mate frenado a mitad de camino. Lluvia contra la ventana. Cámara que se acerca despacio. Cartel: `DOMINGO · MINUTO 90` | "Minuto noventa. **Penal** en la final." |
-| 2–5 | Problema | Afuera: cielo violeta, la antena del techo se bambolea. Adentro, la tele (genérica) con el arquero agrandándose. Rubén aprieta el almohadón. Cartel: `EL NIÑO ATACA DE NUEVO` | "Afuera, **El Niño**. Rubén ni respira. El nueve toma carrera y..." |
+| 2–5 | Problema | Afuera: cielo violeta, la antena del techo se bambolea. Adentro, la tele (genérica, sin marca) con el arquero de camiseta lisa agrandándose. Rubén aprieta el almohadón. Cartel: `EL NIÑO ATACA DE NUEVO` | "Afuera, **El Niño**. Rubén ni respira. El nueve toma carrera y..." |
 | 5–7 | Problema | Flash blanco: el rayo baja por la antena, chispazo, la casa entera tiembla. | "¡**PUM**! Un rayo directo a la antena." |
 | 7–9 | Problema | La pantalla se apaga en un puntito, sale humito. Rubén ve su propio reflejo en la pantalla negra. Le da dos palmaditas a la tele, como si eso arreglara algo. | "La tele hizo pfff... y **se murió**." |
 | 9–11 | Remate | A través de la pared se escucha "¡GOOOOL!" del vecino; tiembla el cuadro de la pared. Rubén, una lagrimita, el mate goteando. | "El gol se lo **gritó el vecino**." |
@@ -63,12 +66,12 @@ perro Pancho (salchicha). Ventilador de pie viejito, con una cinta de colores at
 ### Texto para ElevenLabs
 
 ```
-¿Cuarenta y un grados a la sombra? [suspira] Gustavo no tiene sombra.
+¿Cuarenta y uno a la sombra? [suspira] Gustavo ni sombra tiene.
 Su única esperanza: el ventilador. Gira... gira más despacito... y se va.
 [indignado] Y Gustavo se derrite. Literal.
 [risas] Queda un charquito con ojotas... y el perro se acuesta encima, a refrescarse.
 Hasta que le vibra el celu: mega sorteo en Milenium. ¡Un aire acondicionado portátil!
-El charquito se rearma y sale, de sombrita en sombrita, hasta Arieta y Triunvirato.
+[decidido] El charquito se rearma de golpe... y sale, dejando huellitas mojadas hasta Arieta y Triunvirato.
 Unas facturas, el cupón...
 [aliviado] Listo: ya estoy participando. Ventilador... estás despedido.
 Sábado veintiséis, dieciocho y treinta. ¡Seguinos, que ya casi somos cinco mil!
@@ -78,12 +81,13 @@ Sábado veintiséis, dieciocho y treinta. ¡Seguinos, que ya casi somos cinco mi
 
 | Seg | Tramo | Qué se ve | Voz / subtítulo |
 |---|---|---|---|
-| 0–2 | Gancho | Termómetro de pared subiendo a toda velocidad; el mercurio llega arriba y salta como un corcho. Cámara que se aleja y muestra el living al rojo, el aire ondulando. Cartel: `DICIEMBRE · 15:00 · 41°C` | "¿41 grados **a la sombra**? Gustavo no tiene sombra." |
+| 0–2 | Gancho | Termómetro de pared subiendo a toda velocidad; el mercurio llega arriba y salta como un corcho. Cámara que se aleja y muestra el living al rojo, el aire ondulando. Cartel: `DICIEMBRE · 15:00 · 41°C` | "¿41 **a la sombra**? Gustavo ni sombra tiene." |
 | 2–6 | Problema | Gustavo pegado al ventilador, la cara aplastada por el viento. La cinta flamea... cada vez menos. El ventilador va frenando y hace un último "clac". Cartel: `OLA DE CALOR` | "Su única esperanza: **el ventilador**. Gira... gira más despacito... y se va." |
 | 6–8.5 | Problema | Gustavo se derrite de a poco: primero las orejas, después la nariz, hasta resbalar del sillón. | "Y Gustavo **se derrite**. Literal." |
 | 8.5–12 | Remate | En el piso queda un charquito con dos ojotas y la toalla. Pancho llega, se acuesta encima y suspira feliz. | "Queda un **charquito con ojotas**... y el perro se acuesta encima, a refrescarse." |
-| 12–15 | Notificación | El celu vibra adentro del charco, hace burbujitas. Pantalla: `MEGA SORTEO EN MILENIUM 🎁` · `Aire acondicionado portátil`. Al charco le aparecen dos ojos. | "Hasta que le vibra el celu: mega sorteo en Milenium. ¡Un **aire acondicionado** portátil!" |
-| 15–19.5 | Mapa | El charquito se rearma en Gustavo (con ojotas). Mapa 3D a pleno sol: va saltando de sombra de árbol en sombra de árbol; ruta dorada hasta el pin con el logo. Cartel: `ARIETA Y TRIUNVIRATO` | "El charquito se rearma y sale, de sombrita en sombrita, hasta **Arieta y Triunvirato**." |
+| 12–15 | Notificación | El celu vibra al lado del charco. Al charco le aparecen dos ojos, se estira para ver la pantalla: `MEGA SORTEO EN MILENIUM 🎁` · `Aire acondicionado portátil`. Los ojos se abren grandes. | "Hasta que le vibra el celu: mega sorteo en Milenium. ¡Un **aire acondicionado** portátil!" |
+| 15–16.5 | Rearmado | ¡Plop! El charco salta y se rearma de golpe en Gustavo, todavía goteando, con cara de decidido; se calza las ojotas y arranca. Pancho lo mira ofendido (le sacaron la pileta). | "El charquito se **rearma de golpe**..." |
+| 16.5–19.5 | Mapa | Mapa 3D a pleno sol: Gustavo camina decidido y va dejando **huellitas mojadas** que marcan el recorrido, con la ruta dorada encima, hasta el pin con el logo. Cartel: `ARIETA Y TRIUNVIRATO` | "...y sale, dejando **huellitas mojadas** hasta Arieta y Triunvirato." |
 | 19.5–26 | Local | En Milenium compra facturas, recibe el cupón, lo completa. Mira a cámara serio, después a un ventilador imaginario. | "Unas **facturas**, el cupón... Listo: **ya estoy participando**. Ventilador... estás despedido." |
 | 26–29 | Cierre | Aire acondicionado portátil (foto real o modelo genérico) + logo. Mismos tres carteles de cierre. | "Sábado 26, 18:30. ¡**Seguinos**, que ya casi somos 5.000!" |
 
@@ -119,7 +123,7 @@ Sábado veintiséis, dieciocho y treinta. ¡Y seguinos, que llegamos a los cinco
 | Seg | Tramo | Qué se ve | Voz / subtítulo |
 |---|---|---|---|
 | 0–2 | Gancho | Ya arrancado: el grupo bailando a full, brazos arriba, luces que rebotan. Agus levanta el parlantito como un trofeo. Cámara que gira alrededor. Cartel: `SÁBADO · 23:45` | "¡**Subile**, subile, subile!" |
-| 2–5 | Problema | Plano general del patio, guirnalda, humito de la parrilla. Cumbia (música original, sin temas reales). Cartel: `LA JUNTADA` | "Juntada en lo de Agus. La **cumbia** en la mejor parte. Todos arriba." |
+| 2–5 | Problema | Plano general del patio, guirnalda, humito de la parrilla. Cumbia **original compuesta para el video** (sin temas reales ni samples con derechos). Cartel: `LA JUNTADA` | "Juntada en lo de Agus. La **cumbia** en la mejor parte. Todos arriba." |
 | 5–7.5 | Problema | Primer plano del parlantito: luz roja titilando, "tu-tuuu" y se apaga. | "Y el parlantito hace... tu-tuuu. **Batería baja**." |
 | 7.5–9.5 | Problema | Todos congelados a mitad de paso, uno con el brazo todavía arriba. Grillo. La cámara pasa cara por cara. | "**Silencio** total. Todos se miran." |
 | 9.5–12.5 | Remate | El primo sigue solo con la boca y moviendo los hombros; los demás lo miran sin moverse. Se cae una hoja. | "El primo intenta seguirla con la boca: chunchi, chunchi... **Nadie lo acompaña**." |
@@ -184,4 +188,5 @@ Sábado veintiséis, dieciocho y treinta. ¡Seguinos, que llegamos a los cinco m
   `Sábado 26 · 18:30 · Presencial con DNI` · `Comprá en Milenium y participá` ·
   `Seguinos en @mileniumconfiteria: ¡estamos llegando a los 5.000!`
 - **Sonido:** lluvia, trueno, grito de gol lejano, ventilador, grillo, vibración del celu,
-  cumbia y música de fondo originales (nada de temas con derechos).
+  cumbia y música de fondo **compuestas para estos videos** (nunca temas reales). Si algún efecto
+  sale de un banco, solo CC0 / licencia libre comercial, anotado en `audio/LICENCIAS.md`.

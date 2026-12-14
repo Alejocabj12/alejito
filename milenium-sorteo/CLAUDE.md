@@ -54,7 +54,8 @@ Guiones en `guiones.md`. Cada uno con su gag y su remate; ganchos y personajes d
 
 - Animación 3D tipo dibujito: cabezas redondas, rasgos simples, expresiones exageradas, escenarios de
   barrio argentino (veredas, rejas, medianeras, árboles en la vereda), luz cálida.
-- **Blender (EEVEE)** para la animación: motion blur activado y cámara siempre en movimiento suave
+- **Blender (EEVEE)** para la animación (Blender 5.3 como módulo `bpy` en `.venv/`; en la nube no
+  hay GPU: se renderiza con Mesa por software a 720×1280 y se escala a 1080×1920). Motion blur activado y cámara siempre en movimiento suave
   (push-in, paneos lentos, nunca cámara clavada).
 - **Remotion** para voz, subtítulos y gráficos encima.
 - Subtítulos grandes abajo, palabra por palabra, en blanco con la **palabra clave en amarillo**
@@ -81,6 +82,9 @@ Guiones en `guiones.md`. Cada uno con su gag y su remate; ganchos y personajes d
 
 ## Cuidados
 
+- Música: siempre **compuesta para estos videos** (generada por código) o CC0 / licencia libre
+  comercial. Nunca un tema real. Registrar el origen de cada sonido en `audio/LICENCIAS.md`.
+- Fútbol: equipos inventados, camisetas lisas, sin escudos, nombres ni sponsors reales.
 - Humor de barrio, sin burlarse de nadie en particular ni de grupos de personas.
 - No inventar datos del sorteo: solo los de arriba.
 

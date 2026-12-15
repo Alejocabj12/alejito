@@ -1,0 +1,47 @@
+"""Configuración de todos los personajes de los 4 videos (genéricos, sin marcas)."""
+
+ELENCO = {
+    # 1 · TELE
+    "ruben": dict(piel="clara", pelo="canoso", pelo_color="#C9C4BC", ceja_color="#8E8880", bigote=True,
+                  bigote_color="#D2CDC6", remera="#178A3A", numero="9", panza=1.0, pantalon="short",
+                  pantalon_color="#3B4A6B", calzado="ojotas", ojota_color="#2F7FD0", nariz=0.065, altura=1.0,
+                  ceja_grosor=0.022),
+    "panadera": dict(piel="trigueña", pelo="atado", pelo_color="#3B2418", remera="#F2A229", pantalon="largo",
+                     pantalon_color="#5A3216", calzado="zapatillas", accesorios=["delantal"], broche="#5A3216",
+                     altura=0.97),
+    # 2 · AIRE
+    "gustavo": dict(piel="media", pelo="pelado", ceja_color="#2A1E16", remera="#F4F4F0", panza=0.4, flaco=1.0,
+                    pantalon="short", pantalon_color="#D06A2B", calzado="ojotas", ojota_color="#E0C020",
+                    accesorios=["toalla"], altura=1.02),
+    # 3 · PARLANTE
+    "agus": dict(piel="media", pelo="rulos", pelo_color="#2A1A10", remera="#6A4BC4", manga_larga=True,
+                 pantalon="jogging", pantalon_color="#2B2B33", calzado="zapatillas", altura=1.0),
+    "amiga_anteojos": dict(piel="clara", pelo="atado", pelo_color="#B5562A", remera="#F06A8A", pantalon="largo",
+                           pantalon_color="#3A5FA8", calzado="zapatillas", accesorios=["anteojos"], marco="#2B2B2B",
+                           broche="#FFD23F", altura=0.95),
+    "alto": dict(piel="morena", pelo="corto", pelo_color="#1E140E", remera="#2BA3A0", pantalon="largo",
+                 pantalon_color="#C9B48A", calzado="zapatillas", altura=1.18, flaco=0.85),
+    "bajito": dict(piel="trigueña", pelo="corto", pelo_color="#4A2E1C", remera="#F2C230", pantalon="short",
+                   pantalon_color="#3B6E3B", calzado="zapatillas", altura=0.84, panza=0.3),
+    "amiga_trenzas": dict(piel="morena", pelo="trenzas", pelo_color="#1E120C", remera="#7CC05A", pantalon="largo",
+                          pantalon_color="#E8E0D0", calzado="zapatillas", altura=0.93),
+    "primo": dict(piel="media", pelo="corto", pelo_color="#2A1A10", remera="#E04A3A", pantalon="short",
+                  pantalon_color="#2B2B33", calzado="ojotas", ojota_color="#222222", accesorios=["gorrita"],
+                  gorrita="#1E5AA8", altura=0.98, panza=0.2),
+    # 4 · LUNCH
+    "lucia": dict(piel="clara", pelo="atado", pelo_color="#5A2E1A", remera="#3E7FC2", pantalon="largo",
+                  pantalon_color="#2B2B33", calzado="pantuflas", pantufla_color="#E89AB8", broche="#F2A229",
+                  altura=0.96),
+    "norma": dict(piel="clara", pelo="batido", pelo_color="#B8B0C8", ceja_color="#6E6680", remera="#7A3B6E",
+                  pantalon="largo", pantalon_color="#3A2A3A", calzado="zapatillas", zapa_color="#3A2A3A",
+                  accesorios=["anteojos", "cadenita"], marco="#C79A3A", altura=0.92, panza=0.3),
+    "tio": dict(piel="media", pelo="corto", pelo_color="#3A2A1E", bigote=True, bigote_color="#3A2A1E",
+                remera="#C2B280", pantalon="largo", pantalon_color="#4A3A2A", calzado="zapatillas",
+                accesorios=["gorrito_noel"], altura=1.02, panza=0.8),
+    "tia": dict(piel="trigueña", pelo="batido", pelo_color="#6A3A1E", remera="#E07A3A", pantalon="largo",
+                pantalon_color="#2B2B33", calzado="zapatillas", altura=0.95, panza=0.2),
+    "nene": dict(piel="media", pelo="corto", pelo_color="#4A2E1C", remera="#F2C230", pantalon="short",
+                 pantalon_color="#3A5FA8", calzado="zapatillas", altura=0.62),
+    "nena": dict(piel="clara", pelo="trenzas", pelo_color="#8A5A2E", remera="#F06A8A", pantalon="short",
+                 pantalon_color="#7A3B6E", calzado="zapatillas", altura=0.6),
+}

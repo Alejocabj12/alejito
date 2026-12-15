@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Proyecto de videos aparte (Remotion + Blender), no es parte de la app
+    "milenium-sorteo/**",
   ]),
 ]);
 

@@ -68,13 +68,14 @@ Guiones en `guiones.md`. Cada uno con su gag y su remate; ganchos y personajes d
 
 ## Voz
 
-- ElevenLabs, modelo **Eleven v3**. Credenciales en `milenium-sorteo/.env` (copiadas del `.env` de
+- ElevenLabs, modelo **Eleven v4** (estabilidad 0,2), voz **"Agustín - Fast and Energetic"** (elegida por Alejo). Credenciales en `milenium-sorteo/.env` (copiadas del `.env` de
   la carpeta `luzu-remotion`): `ELEVENLABS_API_KEY` y `ELEVENLABS_VOICE_ID`. El `.env` **nunca** se
   sube a git (ya lo ignora el `.gitignore` de la raíz).
-- Narrador porteño, canchero, contando la anécdota como a un amigo. Voseo.
-- Marcas de emoción de v3 donde sumen: `[risas]`, `[indignado]`, `[susurrando]`, `[gritando]`,
-  `[suspira]`, etc. Si v3 no interpreta alguna en castellano, probar la equivalente en inglés
-  (`[laughs]`, `[angry]`, `[whispers]`, `[shouting]`, `[sighs]`).
+- Narrador porteño, canchero, contando la anécdota como a un amigo. Voseo. Con el énfasis y el ritmo
+  del video de los trapitos, pero **sin malas palabras** (Alejo lo pidió así). Mayúsculas en la
+  palabra a remarcar.
+- Marcas de emoción en inglés, que v4 sigue mejor: `[whispers]`, `[shouting]`, `[frustrated]`,
+  `[laughs]`, `[sighs]`, `[sarcastic]`, `[excited]`, `[mischievously]`.
 - Una sola voz: el narrador también hace las líneas de los personajes, actuándolas.
 - Números escritos en letras en el texto para ElevenLabs ("dieciocho y treinta"); en subtítulos y
   carteles van en cifras ("18:30").

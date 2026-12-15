@@ -1,0 +1,477 @@
+[
+ {
+  "texto": "¡Subile,",
+  "inicio": 0.069,
+  "fin": 0.64
+ },
+ {
+  "texto": "subile,",
+  "inicio": 0.72,
+  "fin": 1.12
+ },
+ {
+  "texto": "subile!",
+  "inicio": 1.2,
+  "fin": 1.8
+ },
+ {
+  "texto": "Juntada",
+  "inicio": 2.0,
+  "fin": 2.48
+ },
+ {
+  "texto": "en",
+  "inicio": 2.52,
+  "fin": 2.56
+ },
+ {
+  "texto": "lo",
+  "inicio": 2.64,
+  "fin": 2.72
+ },
+ {
+  "texto": "de",
+  "inicio": 2.76,
+  "fin": 2.8
+ },
+ {
+  "texto": "Agus.",
+  "inicio": 2.88,
+  "fin": 3.4
+ },
+ {
+  "texto": "La",
+  "inicio": 3.52,
+  "fin": 3.6
+ },
+ {
+  "texto": "cumbia",
+  "inicio": 3.76,
+  "fin": 4.08
+ },
+ {
+  "texto": "en",
+  "inicio": 4.12,
+  "fin": 4.16
+ },
+ {
+  "texto": "la",
+  "inicio": 4.24,
+  "fin": 4.28
+ },
+ {
+  "texto": "mejor",
+  "inicio": 4.32,
+  "fin": 4.72
+ },
+ {
+  "texto": "parte.",
+  "inicio": 4.8,
+  "fin": 5.333
+ },
+ {
+  "texto": "Todos",
+  "inicio": 5.44,
+  "fin": 5.68
+ },
+ {
+  "texto": "arriba.",
+  "inicio": 5.76,
+  "fin": 6.32
+ },
+ {
+  "texto": "Y",
+  "inicio": 6.48,
+  "fin": 6.52
+ },
+ {
+  "texto": "el",
+  "inicio": 6.56,
+  "fin": 6.64
+ },
+ {
+  "texto": "parlantito",
+  "inicio": 6.72,
+  "fin": 7.2
+ },
+ {
+  "texto": "hace...",
+  "inicio": 7.28,
+  "fin": 7.92
+ },
+ {
+  "texto": "\"tu-tuuu\".",
+  "inicio": 8.08,
+  "fin": 9.12
+ },
+ {
+  "texto": "Batería",
+  "inicio": 9.691,
+  "fin": 9.92
+ },
+ {
+  "texto": "baja.",
+  "inicio": 10.0,
+  "fin": 10.4
+ },
+ {
+  "texto": "Silencio",
+  "inicio": 10.88,
+  "fin": 11.52
+ },
+ {
+  "texto": "total.",
+  "inicio": 11.6,
+  "fin": 12.28
+ },
+ {
+  "texto": "Todos",
+  "inicio": 12.56,
+  "fin": 12.8
+ },
+ {
+  "texto": "se",
+  "inicio": 12.84,
+  "fin": 12.88
+ },
+ {
+  "texto": "miran.",
+  "inicio": 12.96,
+  "fin": 13.44
+ },
+ {
+  "texto": "El",
+  "inicio": 14.08,
+  "fin": 14.24
+ },
+ {
+  "texto": "primo",
+  "inicio": 14.32,
+  "fin": 14.56
+ },
+ {
+  "texto": "la",
+  "inicio": 14.6,
+  "fin": 14.64
+ },
+ {
+  "texto": "sigue",
+  "inicio": 14.72,
+  "fin": 14.92
+ },
+ {
+  "texto": "con",
+  "inicio": 14.96,
+  "fin": 15.04
+ },
+ {
+  "texto": "la",
+  "inicio": 15.12,
+  "fin": 15.2
+ },
+ {
+  "texto": "boca:",
+  "inicio": 15.24,
+  "fin": 15.84
+ },
+ {
+  "texto": "\"chunchi,",
+  "inicio": 15.893,
+  "fin": 16.72
+ },
+ {
+  "texto": "chunchi\"...",
+  "inicio": 16.8,
+  "fin": 17.92
+ },
+ {
+  "texto": "Nadie",
+  "inicio": 18.08,
+  "fin": 18.4
+ },
+ {
+  "texto": "lo",
+  "inicio": 18.44,
+  "fin": 18.48
+ },
+ {
+  "texto": "acompaña.",
+  "inicio": 18.56,
+  "fin": 19.2
+ },
+ {
+  "texto": "En",
+  "inicio": 19.6,
+  "fin": 19.68
+ },
+ {
+  "texto": "eso",
+  "inicio": 19.76,
+  "fin": 20.0
+ },
+ {
+  "texto": "le",
+  "inicio": 20.16,
+  "fin": 20.24
+ },
+ {
+  "texto": "vibra",
+  "inicio": 20.32,
+  "fin": 20.56
+ },
+ {
+  "texto": "el",
+  "inicio": 20.6,
+  "fin": 20.64
+ },
+ {
+  "texto": "celu",
+  "inicio": 20.72,
+  "fin": 20.96
+ },
+ {
+  "texto": "a",
+  "inicio": 21.0,
+  "fin": 21.04
+ },
+ {
+  "texto": "Agus:",
+  "inicio": 21.12,
+  "fin": 21.76
+ },
+ {
+  "texto": "mega",
+  "inicio": 21.92,
+  "fin": 22.16
+ },
+ {
+  "texto": "sorteo",
+  "inicio": 22.24,
+  "fin": 22.56
+ },
+ {
+  "texto": "en",
+  "inicio": 22.64,
+  "fin": 22.72
+ },
+ {
+  "texto": "Milenium.",
+  "inicio": 22.76,
+  "fin": 23.52
+ },
+ {
+  "texto": "¡Un",
+  "inicio": 23.589,
+  "fin": 23.68
+ },
+ {
+  "texto": "parlante!",
+  "inicio": 23.76,
+  "fin": 24.56
+ },
+ {
+  "texto": "Y",
+  "inicio": 24.8,
+  "fin": 24.88
+ },
+ {
+  "texto": "sale",
+  "inicio": 24.96,
+  "fin": 25.2
+ },
+ {
+  "texto": "con",
+  "inicio": 25.28,
+  "fin": 25.44
+ },
+ {
+  "texto": "toda",
+  "inicio": 25.6,
+  "fin": 25.76
+ },
+ {
+  "texto": "la",
+  "inicio": 25.84,
+  "fin": 25.92
+ },
+ {
+  "texto": "juntada",
+  "inicio": 25.96,
+  "fin": 26.32
+ },
+ {
+  "texto": "atrás,",
+  "inicio": 26.44,
+  "fin": 26.8
+ },
+ {
+  "texto": "en",
+  "inicio": 26.84,
+  "fin": 26.88
+ },
+ {
+  "texto": "trencito,",
+  "inicio": 26.96,
+  "fin": 27.68
+ },
+ {
+  "texto": "hasta",
+  "inicio": 27.72,
+  "fin": 27.92
+ },
+ {
+  "texto": "Arieta",
+  "inicio": 27.96,
+  "fin": 28.32
+ },
+ {
+  "texto": "y",
+  "inicio": 28.347,
+  "fin": 28.373
+ },
+ {
+  "texto": "Triunvirato.",
+  "inicio": 28.4,
+  "fin": 29.36
+ },
+ {
+  "texto": "Medialunas",
+  "inicio": 29.44,
+  "fin": 29.92
+ },
+ {
+  "texto": "para",
+  "inicio": 30.0,
+  "fin": 30.16
+ },
+ {
+  "texto": "todos,",
+  "inicio": 30.24,
+  "fin": 30.72
+ },
+ {
+  "texto": "el",
+  "inicio": 30.8,
+  "fin": 30.88
+ },
+ {
+  "texto": "cupón...",
+  "inicio": 30.96,
+  "fin": 31.68
+ },
+ {
+  "texto": "Listo:",
+  "inicio": 32.036,
+  "fin": 32.4
+ },
+ {
+  "texto": "ya",
+  "inicio": 32.48,
+  "fin": 32.56
+ },
+ {
+  "texto": "estoy",
+  "inicio": 32.64,
+  "fin": 32.8
+ },
+ {
+  "texto": "participando.",
+  "inicio": 32.92,
+  "fin": 33.6
+ },
+ {
+  "texto": "La",
+  "inicio": 34.0,
+  "fin": 34.08
+ },
+ {
+  "texto": "próxima,",
+  "inicio": 34.16,
+  "fin": 34.8
+ },
+ {
+  "texto": "la",
+  "inicio": 34.88,
+  "fin": 34.96
+ },
+ {
+  "texto": "cumbia",
+  "inicio": 35.04,
+  "fin": 35.44
+ },
+ {
+  "texto": "no",
+  "inicio": 35.6,
+  "fin": 35.68
+ },
+ {
+  "texto": "para.",
+  "inicio": 35.84,
+  "fin": 36.48
+ },
+ {
+  "texto": "Sábado",
+  "inicio": 36.56,
+  "fin": 36.88
+ },
+ {
+  "texto": "veintiséis,",
+  "inicio": 36.92,
+  "fin": 37.68
+ },
+ {
+  "texto": "dieciocho",
+  "inicio": 37.8,
+  "fin": 38.2
+ },
+ {
+  "texto": "y",
+  "inicio": 38.24,
+  "fin": 38.32
+ },
+ {
+  "texto": "treinta.",
+  "inicio": 38.4,
+  "fin": 39.04
+ },
+ {
+  "texto": "¡Y",
+  "inicio": 39.067,
+  "fin": 39.12
+ },
+ {
+  "texto": "seguinos,",
+  "inicio": 39.2,
+  "fin": 39.84
+ },
+ {
+  "texto": "que",
+  "inicio": 39.88,
+  "fin": 39.92
+ },
+ {
+  "texto": "llegamos",
+  "inicio": 40.0,
+  "fin": 40.4
+ },
+ {
+  "texto": "a",
+  "inicio": 40.427,
+  "fin": 40.453
+ },
+ {
+  "texto": "los",
+  "inicio": 40.48,
+  "fin": 40.56
+ },
+ {
+  "texto": "cinco",
+  "inicio": 40.64,
+  "fin": 40.8
+ },
+ {
+  "texto": "mil!",
+  "inicio": 40.88,
+  "fin": 41.44
+ }
+]

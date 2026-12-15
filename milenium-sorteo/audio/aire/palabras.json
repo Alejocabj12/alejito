@@ -1,0 +1,462 @@
+[
+ {
+  "texto": "¿Cuarenta",
+  "inicio": 0.0,
+  "fin": 0.44
+ },
+ {
+  "texto": "y",
+  "inicio": 0.48,
+  "fin": 0.52
+ },
+ {
+  "texto": "uno",
+  "inicio": 0.56,
+  "fin": 0.64
+ },
+ {
+  "texto": "a",
+  "inicio": 0.72,
+  "fin": 0.8
+ },
+ {
+  "texto": "la",
+  "inicio": 0.84,
+  "fin": 0.88
+ },
+ {
+  "texto": "sombra?",
+  "inicio": 0.96,
+  "fin": 1.52
+ },
+ {
+  "texto": "Gustavo",
+  "inicio": 2.8,
+  "fin": 3.2
+ },
+ {
+  "texto": "ni",
+  "inicio": 3.28,
+  "fin": 3.44
+ },
+ {
+  "texto": "sombra",
+  "inicio": 3.52,
+  "fin": 3.92
+ },
+ {
+  "texto": "tiene.",
+  "inicio": 4.0,
+  "fin": 4.4
+ },
+ {
+  "texto": "Su",
+  "inicio": 4.88,
+  "fin": 4.96
+ },
+ {
+  "texto": "única",
+  "inicio": 5.04,
+  "fin": 5.2
+ },
+ {
+  "texto": "esperanza:",
+  "inicio": 5.28,
+  "fin": 6.24
+ },
+ {
+  "texto": "el",
+  "inicio": 6.28,
+  "fin": 6.32
+ },
+ {
+  "texto": "ventilador.",
+  "inicio": 6.4,
+  "fin": 7.04
+ },
+ {
+  "texto": "Gira...",
+  "inicio": 7.68,
+  "fin": 8.64
+ },
+ {
+  "texto": "gira",
+  "inicio": 8.68,
+  "fin": 8.88
+ },
+ {
+  "texto": "más",
+  "inicio": 8.92,
+  "fin": 9.04
+ },
+ {
+  "texto": "despacito...",
+  "inicio": 9.12,
+  "fin": 10.48
+ },
+ {
+  "texto": "y",
+  "inicio": 10.52,
+  "fin": 10.56
+ },
+ {
+  "texto": "se",
+  "inicio": 10.64,
+  "fin": 10.72
+ },
+ {
+  "texto": "va.",
+  "inicio": 10.8,
+  "fin": 11.04
+ },
+ {
+  "texto": "Y",
+  "inicio": 11.52,
+  "fin": 11.6
+ },
+ {
+  "texto": "Gustavo",
+  "inicio": 11.64,
+  "fin": 12.16
+ },
+ {
+  "texto": "se",
+  "inicio": 12.4,
+  "fin": 12.56
+ },
+ {
+  "texto": "derrite.",
+  "inicio": 12.6,
+  "fin": 13.2
+ },
+ {
+  "texto": "Literal.",
+  "inicio": 13.6,
+  "fin": 14.24
+ },
+ {
+  "texto": "Queda",
+  "inicio": 15.04,
+  "fin": 15.2
+ },
+ {
+  "texto": "un",
+  "inicio": 15.24,
+  "fin": 15.28
+ },
+ {
+  "texto": "charquito",
+  "inicio": 15.36,
+  "fin": 15.76
+ },
+ {
+  "texto": "con",
+  "inicio": 15.84,
+  "fin": 15.92
+ },
+ {
+  "texto": "ojotas...",
+  "inicio": 16.0,
+  "fin": 16.8
+ },
+ {
+  "texto": "y",
+  "inicio": 16.84,
+  "fin": 16.88
+ },
+ {
+  "texto": "el",
+  "inicio": 16.92,
+  "fin": 16.96
+ },
+ {
+  "texto": "perro",
+  "inicio": 17.04,
+  "fin": 17.28
+ },
+ {
+  "texto": "se",
+  "inicio": 17.32,
+  "fin": 17.36
+ },
+ {
+  "texto": "acuesta",
+  "inicio": 17.44,
+  "fin": 17.68
+ },
+ {
+  "texto": "encima,",
+  "inicio": 17.8,
+  "fin": 18.32
+ },
+ {
+  "texto": "a",
+  "inicio": 18.36,
+  "fin": 18.4
+ },
+ {
+  "texto": "refrescarse.",
+  "inicio": 18.48,
+  "fin": 19.32
+ },
+ {
+  "texto": "Hasta",
+  "inicio": 19.52,
+  "fin": 19.76
+ },
+ {
+  "texto": "que",
+  "inicio": 19.84,
+  "fin": 19.88
+ },
+ {
+  "texto": "le",
+  "inicio": 19.92,
+  "fin": 20.0
+ },
+ {
+  "texto": "vibra",
+  "inicio": 20.04,
+  "fin": 20.24
+ },
+ {
+  "texto": "el",
+  "inicio": 20.28,
+  "fin": 20.32
+ },
+ {
+  "texto": "celu:",
+  "inicio": 20.4,
+  "fin": 21.12
+ },
+ {
+  "texto": "mega",
+  "inicio": 21.28,
+  "fin": 21.52
+ },
+ {
+  "texto": "sorteo",
+  "inicio": 21.6,
+  "fin": 22.0
+ },
+ {
+  "texto": "en",
+  "inicio": 22.04,
+  "fin": 22.08
+ },
+ {
+  "texto": "Milenium.",
+  "inicio": 22.12,
+  "fin": 22.72
+ },
+ {
+  "texto": "¡Un",
+  "inicio": 23.074,
+  "fin": 23.12
+ },
+ {
+  "texto": "aire",
+  "inicio": 23.24,
+  "fin": 23.36
+ },
+ {
+  "texto": "acondicionado",
+  "inicio": 23.4,
+  "fin": 24.0
+ },
+ {
+  "texto": "portátil!",
+  "inicio": 24.08,
+  "fin": 24.8
+ },
+ {
+  "texto": "El",
+  "inicio": 25.04,
+  "fin": 25.12
+ },
+ {
+  "texto": "charquito",
+  "inicio": 25.2,
+  "fin": 25.6
+ },
+ {
+  "texto": "se",
+  "inicio": 25.68,
+  "fin": 25.76
+ },
+ {
+  "texto": "rearma",
+  "inicio": 25.84,
+  "fin": 26.24
+ },
+ {
+  "texto": "de",
+  "inicio": 26.28,
+  "fin": 26.32
+ },
+ {
+  "texto": "golpe...",
+  "inicio": 26.4,
+  "fin": 27.04
+ },
+ {
+  "texto": "y",
+  "inicio": 27.08,
+  "fin": 27.12
+ },
+ {
+  "texto": "sale,",
+  "inicio": 27.2,
+  "fin": 27.68
+ },
+ {
+  "texto": "dejando",
+  "inicio": 27.76,
+  "fin": 28.08
+ },
+ {
+  "texto": "huellitas",
+  "inicio": 28.12,
+  "fin": 28.48
+ },
+ {
+  "texto": "mojadas",
+  "inicio": 28.56,
+  "fin": 28.96
+ },
+ {
+  "texto": "hasta",
+  "inicio": 29.04,
+  "fin": 29.2
+ },
+ {
+  "texto": "Arieta",
+  "inicio": 29.24,
+  "fin": 29.6
+ },
+ {
+  "texto": "y",
+  "inicio": 29.627,
+  "fin": 29.653
+ },
+ {
+  "texto": "Triunvirato.",
+  "inicio": 29.68,
+  "fin": 30.56
+ },
+ {
+  "texto": "Unas",
+  "inicio": 30.8,
+  "fin": 30.96
+ },
+ {
+  "texto": "facturas,",
+  "inicio": 31.08,
+  "fin": 31.76
+ },
+ {
+  "texto": "el",
+  "inicio": 31.8,
+  "fin": 31.84
+ },
+ {
+  "texto": "cupón...",
+  "inicio": 31.92,
+  "fin": 32.8
+ },
+ {
+  "texto": "Listo:",
+  "inicio": 32.88,
+  "fin": 33.44
+ },
+ {
+  "texto": "ya",
+  "inicio": 33.48,
+  "fin": 33.52
+ },
+ {
+  "texto": "estoy",
+  "inicio": 33.6,
+  "fin": 33.76
+ },
+ {
+  "texto": "participando.",
+  "inicio": 33.84,
+  "fin": 34.56
+ },
+ {
+  "texto": "Ventilador...",
+  "inicio": 35.086,
+  "fin": 35.92
+ },
+ {
+  "texto": "estás",
+  "inicio": 36.04,
+  "fin": 36.24
+ },
+ {
+  "texto": "despedido.",
+  "inicio": 36.36,
+  "fin": 36.96
+ },
+ {
+  "texto": "Sábado",
+  "inicio": 37.36,
+  "fin": 37.68
+ },
+ {
+  "texto": "veintiséis,",
+  "inicio": 37.72,
+  "fin": 38.48
+ },
+ {
+  "texto": "dieciocho",
+  "inicio": 38.6,
+  "fin": 39.0
+ },
+ {
+  "texto": "y",
+  "inicio": 39.04,
+  "fin": 39.12
+ },
+ {
+  "texto": "treinta.",
+  "inicio": 39.2,
+  "fin": 39.84
+ },
+ {
+  "texto": "¡Seguinos,",
+  "inicio": 39.893,
+  "fin": 40.48
+ },
+ {
+  "texto": "que",
+  "inicio": 40.52,
+  "fin": 40.56
+ },
+ {
+  "texto": "ya",
+  "inicio": 40.68,
+  "fin": 40.8
+ },
+ {
+  "texto": "casi",
+  "inicio": 40.84,
+  "fin": 41.12
+ },
+ {
+  "texto": "somos",
+  "inicio": 41.2,
+  "fin": 41.36
+ },
+ {
+  "texto": "cinco",
+  "inicio": 41.44,
+  "fin": 41.6
+ },
+ {
+  "texto": "mil!",
+  "inicio": 41.68,
+  "fin": 42.24
+ }
+]

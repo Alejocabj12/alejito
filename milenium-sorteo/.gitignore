@@ -4,3 +4,6 @@ node_modules/
 build/
 tmp/
 *.blend1
+
+# audios intermedios: se regeneran con herramientas/recortar_voz.py y mezcla.py
+audio/**/*.wav

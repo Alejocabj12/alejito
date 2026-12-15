@@ -1,0 +1,25 @@
+{
+  "name": "milenium-sorteo-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Voz, subtítulos y gráficos de los 4 videos del sorteo de fin de año de Milenium",
+  "scripts": {
+    "studio": "remotion studio",
+    "render:tele": "remotion render Tele ../salida/milenium-sorteo-1-tele.mp4",
+    "render:aire": "remotion render Aire ../salida/milenium-sorteo-2-aire.mp4",
+    "render:parlante": "remotion render Parlante ../salida/milenium-sorteo-3-parlante.mp4",
+    "render:lunch": "remotion render Lunch ../salida/milenium-sorteo-4-lunch.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.543",
+    "@remotion/google-fonts": "4.0.543",
+    "@remotion/media": "4.0.543",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.543"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}

@@ -1,0 +1,462 @@
+[
+ {
+  "texto": "Minuto",
+  "inicio": 0.01,
+  "fin": 0.391
+ },
+ {
+  "texto": "noventa.",
+  "inicio": 0.467,
+  "fin": 1.139
+ },
+ {
+  "texto": "Penal",
+  "inicio": 1.182,
+  "fin": 1.487
+ },
+ {
+  "texto": "en",
+  "inicio": 1.525,
+  "fin": 1.563
+ },
+ {
+  "texto": "la",
+  "inicio": 1.602,
+  "fin": 1.64
+ },
+ {
+  "texto": "final.",
+  "inicio": 1.716,
+  "fin": 2.188
+ },
+ {
+  "texto": "Afuera,",
+  "inicio": 2.24,
+  "fin": 2.769
+ },
+ {
+  "texto": "El",
+  "inicio": 2.812,
+  "fin": 2.888
+ },
+ {
+  "texto": "Niño.",
+  "inicio": 2.965,
+  "fin": 3.346
+ },
+ {
+  "texto": "El",
+  "inicio": 4.171,
+  "fin": 4.242
+ },
+ {
+  "texto": "nueve",
+  "inicio": 4.318,
+  "fin": 4.471
+ },
+ {
+  "texto": "toma",
+  "inicio": 4.6,
+  "fin": 4.747
+ },
+ {
+  "texto": "carrera",
+  "inicio": 4.824,
+  "fin": 5.205
+ },
+ {
+  "texto": "y...",
+  "inicio": 5.281,
+  "fin": 5.62
+ },
+ {
+  "texto": "¡PUM!",
+  "inicio": 5.671,
+  "fin": 6.063
+ },
+ {
+  "texto": "Un",
+  "inicio": 6.139,
+  "fin": 6.292
+ },
+ {
+  "texto": "rayo",
+  "inicio": 6.444,
+  "fin": 6.749
+ },
+ {
+  "texto": "directo",
+  "inicio": 6.826,
+  "fin": 7.226
+ },
+ {
+  "texto": "a",
+  "inicio": 7.245,
+  "fin": 7.264
+ },
+ {
+  "texto": "la",
+  "inicio": 7.283,
+  "fin": 7.321
+ },
+ {
+  "texto": "antena.",
+  "inicio": 7.359,
+  "fin": 7.822
+ },
+ {
+  "texto": "La",
+  "inicio": 7.912,
+  "fin": 7.989
+ },
+ {
+  "texto": "tele",
+  "inicio": 8.065,
+  "fin": 8.217
+ },
+ {
+  "texto": "hizo",
+  "inicio": 8.255,
+  "fin": 8.522
+ },
+ {
+  "texto": "\"pfff\"...",
+  "inicio": 8.575,
+  "fin": 9.056
+ },
+ {
+  "texto": "y",
+  "inicio": 9.094,
+  "fin": 9.132
+ },
+ {
+  "texto": "se",
+  "inicio": 9.209,
+  "fin": 9.361
+ },
+ {
+  "texto": "murió.",
+  "inicio": 9.438,
+  "fin": 9.785
+ },
+ {
+  "texto": "Y",
+  "inicio": 10.362,
+  "fin": 10.4
+ },
+ {
+  "texto": "el",
+  "inicio": 10.477,
+  "fin": 10.553
+ },
+ {
+  "texto": "gol",
+  "inicio": 10.591,
+  "fin": 10.782
+ },
+ {
+  "texto": "se",
+  "inicio": 10.858,
+  "fin": 10.934
+ },
+ {
+  "texto": "lo",
+  "inicio": 10.972,
+  "fin": 11.01
+ },
+ {
+  "texto": "gritó",
+  "inicio": 11.049,
+  "fin": 11.265
+ },
+ {
+  "texto": "el",
+  "inicio": 11.29,
+  "fin": 11.316
+ },
+ {
+  "texto": "vecino.",
+  "inicio": 11.43,
+  "fin": 11.854
+ },
+ {
+  "texto": "En",
+  "inicio": 11.945,
+  "fin": 12.021
+ },
+ {
+  "texto": "eso",
+  "inicio": 12.135,
+  "fin": 12.25
+ },
+ {
+  "texto": "le",
+  "inicio": 12.288,
+  "fin": 12.326
+ },
+ {
+  "texto": "vibra",
+  "inicio": 12.402,
+  "fin": 12.631
+ },
+ {
+  "texto": "el",
+  "inicio": 12.669,
+  "fin": 12.707
+ },
+ {
+  "texto": "celu:",
+  "inicio": 12.784,
+  "fin": 13.184
+ },
+ {
+  "texto": "mega",
+  "inicio": 13.337,
+  "fin": 13.565
+ },
+ {
+  "texto": "sorteo",
+  "inicio": 13.642,
+  "fin": 13.947
+ },
+ {
+  "texto": "en",
+  "inicio": 14.023,
+  "fin": 14.099
+ },
+ {
+  "texto": "Milenium.",
+  "inicio": 14.201,
+  "fin": 14.619
+ },
+ {
+  "texto": "¡Una",
+  "inicio": 14.659,
+  "fin": 14.747
+ },
+ {
+  "texto": "Smart",
+  "inicio": 14.824,
+  "fin": 15.129
+ },
+ {
+  "texto": "TV",
+  "inicio": 15.167,
+  "fin": 15.357
+ },
+ {
+  "texto": "de",
+  "inicio": 15.396,
+  "fin": 15.434
+ },
+ {
+  "texto": "sesenta",
+  "inicio": 15.51,
+  "fin": 15.815
+ },
+ {
+  "texto": "y",
+  "inicio": 15.891,
+  "fin": 15.968
+ },
+ {
+  "texto": "cinco",
+  "inicio": 16.006,
+  "fin": 16.12
+ },
+ {
+  "texto": "pulgadas!",
+  "inicio": 16.273,
+  "fin": 16.883
+ },
+ {
+  "texto": "Paraguas,",
+  "inicio": 16.978,
+  "fin": 17.588
+ },
+ {
+  "texto": "ojotas,",
+  "inicio": 17.664,
+  "fin": 18.122
+ },
+ {
+  "texto": "y",
+  "inicio": 18.16,
+  "fin": 18.198
+ },
+ {
+  "texto": "derecho",
+  "inicio": 18.275,
+  "fin": 18.58
+ },
+ {
+  "texto": "a",
+  "inicio": 18.618,
+  "fin": 18.656
+ },
+ {
+  "texto": "Arieta",
+  "inicio": 18.694,
+  "fin": 18.961
+ },
+ {
+  "texto": "y",
+  "inicio": 18.999,
+  "fin": 19.037
+ },
+ {
+  "texto": "Triunvirato.",
+  "inicio": 19.075,
+  "fin": 19.657
+ },
+ {
+  "texto": "Docena",
+  "inicio": 19.733,
+  "fin": 20.038
+ },
+ {
+  "texto": "de",
+  "inicio": 20.076,
+  "fin": 20.114
+ },
+ {
+  "texto": "medialunas,",
+  "inicio": 20.191,
+  "fin": 20.877
+ },
+ {
+  "texto": "el",
+  "inicio": 20.915,
+  "fin": 20.953
+ },
+ {
+  "texto": "cupón...",
+  "inicio": 21.03,
+  "fin": 21.611
+ },
+ {
+  "texto": "Listo:",
+  "inicio": 21.807,
+  "fin": 22.021
+ },
+ {
+  "texto": "ya",
+  "inicio": 22.097,
+  "fin": 22.173
+ },
+ {
+  "texto": "estoy",
+  "inicio": 22.25,
+  "fin": 22.402
+ },
+ {
+  "texto": "participando.",
+  "inicio": 22.517,
+  "fin": 23.112
+ },
+ {
+  "texto": "El",
+  "inicio": 23.146,
+  "fin": 23.184
+ },
+ {
+  "texto": "próximo",
+  "inicio": 23.337,
+  "fin": 23.642
+ },
+ {
+  "texto": "penal",
+  "inicio": 23.718,
+  "fin": 23.947
+ },
+ {
+  "texto": "lo",
+  "inicio": 24.023,
+  "fin": 24.099
+ },
+ {
+  "texto": "veo",
+  "inicio": 24.175,
+  "fin": 24.302
+ },
+ {
+  "texto": "en",
+  "inicio": 24.354,
+  "fin": 24.404
+ },
+ {
+  "texto": "GRANDE,",
+  "inicio": 24.442,
+  "fin": 24.785
+ },
+ {
+  "texto": "papá.",
+  "inicio": 24.862,
+  "fin": 25.31
+ },
+ {
+  "texto": "Sábado",
+  "inicio": 25.348,
+  "fin": 25.615
+ },
+ {
+  "texto": "veintiséis,",
+  "inicio": 25.691,
+  "fin": 26.301
+ },
+ {
+  "texto": "dieciocho",
+  "inicio": 26.416,
+  "fin": 26.759
+ },
+ {
+  "texto": "y",
+  "inicio": 26.835,
+  "fin": 26.911
+ },
+ {
+  "texto": "treinta.",
+  "inicio": 26.988,
+  "fin": 27.316
+ },
+ {
+  "texto": "¡Y",
+  "inicio": 27.318,
+  "fin": 27.369
+ },
+ {
+  "texto": "seguinos,",
+  "inicio": 27.445,
+  "fin": 27.979
+ },
+ {
+  "texto": "que",
+  "inicio": 28.017,
+  "fin": 28.055
+ },
+ {
+  "texto": "llegamos",
+  "inicio": 28.132,
+  "fin": 28.513
+ },
+ {
+  "texto": "a",
+  "inicio": 28.539,
+  "fin": 28.563
+ },
+ {
+  "texto": "los",
+  "inicio": 28.589,
+  "fin": 28.665
+ },
+ {
+  "texto": "cinco",
+  "inicio": 28.742,
+  "fin": 28.894
+ },
+ {
+  "texto": "mil!",
+  "inicio": 28.97,
+  "fin": 29.304
+ }
+]

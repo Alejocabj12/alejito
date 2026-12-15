@@ -27,15 +27,15 @@ ni sponsors; el marcador de la tele dice solo `LOC 0 - 0 VIS · 90'`.
 ### Texto para ElevenLabs
 
 ```
-[susurrando] Minuto noventa. Penal en la final.
+[whispers] Minuto noventa. Penal en la final.
 Afuera, El Niño. Rubén ni respira. El nueve toma carrera y...
-[gritando] ¡PUM! Un rayo directo a la antena.
-[indignado] La tele hizo "pfff"... y se murió.
-[risas] El gol se lo gritó el vecino.
-En eso le vibra el celu: mega sorteo en Milenium. ¡Una Smart TV de sesenta y cinco pulgadas!
+[shouting] ¡PUM! Un rayo directo a la antena.
+[frustrated] La tele hizo "pfff"... y se murió.
+[laughs] Y el gol se lo gritó el vecino.
+En eso le vibra el celu: mega sorteo en Milenium. [excited] ¡Una Smart TV de sesenta y cinco pulgadas!
 Paraguas, ojotas, y derecho a Arieta y Triunvirato.
 Docena de medialunas, el cupón...
-[orgulloso] Listo: ya estoy participando. El próximo penal lo veo en grande.
+[proudly] Listo: ya estoy participando. El próximo penal lo veo en GRANDE, papá.
 Sábado veintiséis, dieciocho y treinta. ¡Y seguinos, que llegamos a los cinco mil!
 ```
 
@@ -66,14 +66,14 @@ perro Pancho (salchicha). Ventilador de pie viejito, con una cinta de colores at
 ### Texto para ElevenLabs
 
 ```
-¿Cuarenta y uno a la sombra? [suspira] Gustavo ni sombra tiene.
+¿Cuarenta y uno a la sombra? [sighs] Gustavo ni sombra tiene.
 Su única esperanza: el ventilador. Gira... gira más despacito... y se va.
-[indignado] Y Gustavo se derrite. Literal.
-[risas] Queda un charquito con ojotas... y el perro se acuesta encima, a refrescarse.
-Hasta que le vibra el celu: mega sorteo en Milenium. ¡Un aire acondicionado portátil!
-[decidido] El charquito se rearma de golpe... y sale, dejando huellitas mojadas hasta Arieta y Triunvirato.
+Y Gustavo se derrite. Literal.
+[laughs] Queda un charquito con ojotas... y el perro se acuesta encima, a refrescarse.
+Hasta que le vibra el celu: mega sorteo en Milenium. [excited] ¡Un aire acondicionado portátil!
+El charquito se rearma de golpe... y sale, dejando huellitas mojadas hasta Arieta y Triunvirato.
 Unas facturas, el cupón...
-[aliviado] Listo: ya estoy participando. Ventilador... estás despedido.
+[relieved] Listo: ya estoy participando. [sarcastic] Ventilador... estás despedido.
 Sábado veintiséis, dieciocho y treinta. ¡Seguinos, que ya casi somos cinco mil!
 ```
 
@@ -105,16 +105,16 @@ guirnalda de lucecitas, parrilla de fondo. Parlantito redondo del tamaño de un 
 ### Texto para ElevenLabs
 
 ```
-[gritando] ¡Subile, subile, subile!
+[shouting] ¡Subile, subile, subile!
 Juntada en lo de Agus. La cumbia en la mejor parte. Todos arriba.
 Y el parlantito hace... "tu-tuuu".
-[susurrando] Batería baja.
+[whispers] Batería baja.
 Silencio total. Todos se miran.
-[risas] El primo intenta seguirla con la boca: "chunchi, chunchi"... Nadie lo acompaña.
-En eso le vibra el celu a Agus: mega sorteo en Milenium. ¡Un parlante!
+[laughs] El primo la sigue con la boca: "chunchi, chunchi"... Nadie lo acompaña.
+En eso le vibra el celu a Agus: mega sorteo en Milenium. [excited] ¡Un parlante!
 Y sale con toda la juntada atrás, en trencito, hasta Arieta y Triunvirato.
 Medialunas para todos, el cupón...
-[canchero] Listo: ya estoy participando. La próxima, la cumbia no para.
+[mischievously] Listo: ya estoy participando. La próxima, la cumbia no para.
 Sábado veintiséis, dieciocho y treinta. ¡Y seguinos, que llegamos a los cinco mil!
 ```
 
@@ -149,14 +149,14 @@ de Papá Noel, la tía, dos chicos. Mesa larga con mantel navideño, guirnalda, 
 ### Texto para ElevenLabs
 
 ```
-[susurrando] Esta es la mirada de una suegra... que acaba de ver la mesa.
+[whispers] Esta es la mirada de una suegra... que acaba de ver la mesa.
 Treinta y uno. Cayó toda la familia. Y en la mesa... un paquete de galletitas.
-[risas] El tío preguntó si era el centro de mesa.
+[laughs] El tío preguntó si era el centro de mesa.
 La suegra no dijo nada. No hizo falta.
-[gritando] ¡Y Lucía se despierta! Era una pesadilla. Todavía hay tiempo.
-Le vibra el celu: mega sorteo en Milenium. ¡Un lunch para recibir el Año Nuevo!
+[shouting] ¡Y Lucía se despierta! Era una pesadilla. Todavía hay tiempo.
+Le vibra el celu: mega sorteo en Milenium. [excited] ¡Un lunch para recibir el Año Nuevo!
 Derecho a Arieta y Triunvirato. Una torta, el cupón...
-[decidida] Listo: ya estoy participando. Este año, mi suegra se queda sin argumentos.
+[mischievously] Listo: ya estoy participando. Este año, mi suegra se queda sin argumentos. Chupate esa mandarina.
 Sábado veintiséis, dieciocho y treinta. ¡Seguinos, que llegamos a los cinco mil!
 ```
 

@@ -1,0 +1,517 @@
+[
+ {
+  "texto": "Esta",
+  "inicio": 0.0,
+  "fin": 0.266
+ },
+ {
+  "texto": "es",
+  "inicio": 0.3,
+  "fin": 0.333
+ },
+ {
+  "texto": "la",
+  "inicio": 0.4,
+  "fin": 0.466
+ },
+ {
+  "texto": "mirada",
+  "inicio": 0.533,
+  "fin": 0.866
+ },
+ {
+  "texto": "de",
+  "inicio": 0.899,
+  "fin": 0.933
+ },
+ {
+  "texto": "una",
+  "inicio": 0.999,
+  "fin": 1.066
+ },
+ {
+  "texto": "suegra...",
+  "inicio": 1.199,
+  "fin": 1.732
+ },
+ {
+  "texto": "que",
+  "inicio": 1.765,
+  "fin": 1.799
+ },
+ {
+  "texto": "acaba",
+  "inicio": 1.898,
+  "fin": 2.132
+ },
+ {
+  "texto": "de",
+  "inicio": 2.165,
+  "fin": 2.198
+ },
+ {
+  "texto": "ver",
+  "inicio": 2.265,
+  "fin": 2.331
+ },
+ {
+  "texto": "la",
+  "inicio": 2.398,
+  "fin": 2.465
+ },
+ {
+  "texto": "mesa.",
+  "inicio": 2.531,
+  "fin": 2.864
+ },
+ {
+  "texto": "Treinta",
+  "inicio": 2.931,
+  "fin": 3.197
+ },
+ {
+  "texto": "y",
+  "inicio": 3.264,
+  "fin": 3.297
+ },
+ {
+  "texto": "uno.",
+  "inicio": 3.331,
+  "fin": 3.647
+ },
+ {
+  "texto": "Cayó",
+  "inicio": 3.68,
+  "fin": 3.98
+ },
+ {
+  "texto": "toda",
+  "inicio": 4.047,
+  "fin": 4.246
+ },
+ {
+  "texto": "la",
+  "inicio": 4.313,
+  "fin": 4.38
+ },
+ {
+  "texto": "familia.",
+  "inicio": 4.413,
+  "fin": 4.846
+ },
+ {
+  "texto": "Y",
+  "inicio": 4.921,
+  "fin": 4.988
+ },
+ {
+  "texto": "en",
+  "inicio": 5.054,
+  "fin": 5.087
+ },
+ {
+  "texto": "la",
+  "inicio": 5.121,
+  "fin": 5.187
+ },
+ {
+  "texto": "mesa...",
+  "inicio": 5.254,
+  "fin": 5.77
+ },
+ {
+  "texto": "un",
+  "inicio": 5.837,
+  "fin": 5.903
+ },
+ {
+  "texto": "paquete",
+  "inicio": 5.97,
+  "fin": 6.303
+ },
+ {
+  "texto": "de",
+  "inicio": 6.336,
+  "fin": 6.37
+ },
+ {
+  "texto": "galletitas.",
+  "inicio": 6.436,
+  "fin": 7.036
+ },
+ {
+  "texto": "El",
+  "inicio": 7.598,
+  "fin": 7.719
+ },
+ {
+  "texto": "tío",
+  "inicio": 7.785,
+  "fin": 7.918
+ },
+ {
+  "texto": "preguntó",
+  "inicio": 7.985,
+  "fin": 8.318
+ },
+ {
+  "texto": "si",
+  "inicio": 8.351,
+  "fin": 8.385
+ },
+ {
+  "texto": "era",
+  "inicio": 8.451,
+  "fin": 8.518
+ },
+ {
+  "texto": "el",
+  "inicio": 8.551,
+  "fin": 8.585
+ },
+ {
+  "texto": "centro",
+  "inicio": 8.651,
+  "fin": 8.851
+ },
+ {
+  "texto": "de",
+  "inicio": 8.918,
+  "fin": 8.984
+ },
+ {
+  "texto": "mesa.",
+  "inicio": 9.084,
+  "fin": 9.317
+ },
+ {
+  "texto": "La",
+  "inicio": 9.417,
+  "fin": 9.484
+ },
+ {
+  "texto": "suegra",
+  "inicio": 9.55,
+  "fin": 9.883
+ },
+ {
+  "texto": "no",
+  "inicio": 10.058,
+  "fin": 10.125
+ },
+ {
+  "texto": "dijo",
+  "inicio": 10.192,
+  "fin": 10.325
+ },
+ {
+  "texto": "nada.",
+  "inicio": 10.391,
+  "fin": 10.637
+ },
+ {
+  "texto": "No",
+  "inicio": 10.699,
+  "fin": 10.766
+ },
+ {
+  "texto": "hizo",
+  "inicio": 10.799,
+  "fin": 10.966
+ },
+ {
+  "texto": "falta.",
+  "inicio": 11.032,
+  "fin": 11.353
+ },
+ {
+  "texto": "¡Y",
+  "inicio": 11.43,
+  "fin": 11.474
+ },
+ {
+  "texto": "Lucía",
+  "inicio": 11.507,
+  "fin": 11.84
+ },
+ {
+  "texto": "se",
+  "inicio": 11.907,
+  "fin": 11.973
+ },
+ {
+  "texto": "despierta!",
+  "inicio": 12.073,
+  "fin": 12.66
+ },
+ {
+  "texto": "Era",
+  "inicio": 12.723,
+  "fin": 12.856
+ },
+ {
+  "texto": "una",
+  "inicio": 12.923,
+  "fin": 12.989
+ },
+ {
+  "texto": "pesadilla.",
+  "inicio": 13.056,
+  "fin": 13.655
+ },
+ {
+  "texto": "Le",
+  "inicio": 14.288,
+  "fin": 14.355
+ },
+ {
+  "texto": "vibra",
+  "inicio": 14.388,
+  "fin": 14.555
+ },
+ {
+  "texto": "el",
+  "inicio": 14.621,
+  "fin": 14.688
+ },
+ {
+  "texto": "celu:",
+  "inicio": 14.788,
+  "fin": 15.004
+ },
+ {
+  "texto": "mega",
+  "inicio": 15.137,
+  "fin": 15.337
+ },
+ {
+  "texto": "sorteo",
+  "inicio": 15.404,
+  "fin": 15.737
+ },
+ {
+  "texto": "en",
+  "inicio": 15.77,
+  "fin": 15.804
+ },
+ {
+  "texto": "Milenium.",
+  "inicio": 15.87,
+  "fin": 16.349
+ },
+ {
+  "texto": "¡Un",
+  "inicio": 16.448,
+  "fin": 16.486
+ },
+ {
+  "texto": "lunch",
+  "inicio": 16.553,
+  "fin": 16.753
+ },
+ {
+  "texto": "para",
+  "inicio": 16.819,
+  "fin": 16.953
+ },
+ {
+  "texto": "recibir",
+  "inicio": 17.019,
+  "fin": 17.286
+ },
+ {
+  "texto": "el",
+  "inicio": 17.319,
+  "fin": 17.352
+ },
+ {
+  "texto": "Año",
+  "inicio": 17.419,
+  "fin": 17.552
+ },
+ {
+  "texto": "Nuevo!",
+  "inicio": 17.719,
+  "fin": 17.948
+ },
+ {
+  "texto": "Derecho",
+  "inicio": 18.018,
+  "fin": 18.285
+ },
+ {
+  "texto": "a",
+  "inicio": 18.351,
+  "fin": 18.396
+ },
+ {
+  "texto": "Arieta",
+  "inicio": 18.44,
+  "fin": 18.751
+ },
+ {
+  "texto": "y",
+  "inicio": 18.774,
+  "fin": 18.795
+ },
+ {
+  "texto": "Triunvirato.",
+  "inicio": 18.818,
+  "fin": 19.405
+ },
+ {
+  "texto": "Una",
+  "inicio": 19.442,
+  "fin": 19.575
+ },
+ {
+  "texto": "torta,",
+  "inicio": 19.675,
+  "fin": 20.075
+ },
+ {
+  "texto": "el",
+  "inicio": 20.142,
+  "fin": 20.208
+ },
+ {
+  "texto": "cupón...",
+  "inicio": 20.275,
+  "fin": 20.808
+ },
+ {
+  "texto": "Listo:",
+  "inicio": 21.044,
+  "fin": 21.232
+ },
+ {
+  "texto": "ya",
+  "inicio": 21.299,
+  "fin": 21.366
+ },
+ {
+  "texto": "estoy",
+  "inicio": 21.432,
+  "fin": 21.565
+ },
+ {
+  "texto": "participando.",
+  "inicio": 21.632,
+  "fin": 22.277
+ },
+ {
+  "texto": "Este",
+  "inicio": 22.306,
+  "fin": 22.573
+ },
+ {
+  "texto": "año,",
+  "inicio": 22.639,
+  "fin": 22.906
+ },
+ {
+  "texto": "mi",
+  "inicio": 22.973,
+  "fin": 23.106
+ },
+ {
+  "texto": "suegra",
+  "inicio": 23.139,
+  "fin": 23.372
+ },
+ {
+  "texto": "se",
+  "inicio": 23.439,
+  "fin": 23.505
+ },
+ {
+  "texto": "queda",
+  "inicio": 23.572,
+  "fin": 23.772
+ },
+ {
+  "texto": "sin",
+  "inicio": 23.838,
+  "fin": 23.972
+ },
+ {
+  "texto": "argumentos.",
+  "inicio": 24.172,
+  "fin": 24.542
+ },
+ {
+  "texto": "Chupate",
+  "inicio": 24.563,
+  "fin": 24.963
+ },
+ {
+  "texto": "esa",
+  "inicio": 25.029,
+  "fin": 25.096
+ },
+ {
+  "texto": "mandarina.",
+  "inicio": 25.196,
+  "fin": 25.608
+ },
+ {
+  "texto": "Sábado",
+  "inicio": 25.729,
+  "fin": 25.995
+ },
+ {
+  "texto": "veintiséis,",
+  "inicio": 26.028,
+  "fin": 26.661
+ },
+ {
+  "texto": "dieciocho",
+  "inicio": 26.728,
+  "fin": 27.061
+ },
+ {
+  "texto": "y",
+  "inicio": 27.127,
+  "fin": 27.194
+ },
+ {
+  "texto": "treinta.",
+  "inicio": 27.261,
+  "fin": 27.619
+ },
+ {
+  "texto": "¡Seguinos,",
+  "inicio": 27.663,
+  "fin": 28.152
+ },
+ {
+  "texto": "que",
+  "inicio": 28.185,
+  "fin": 28.218
+ },
+ {
+  "texto": "llegamos",
+  "inicio": 28.251,
+  "fin": 28.551
+ },
+ {
+  "texto": "a",
+  "inicio": 28.618,
+  "fin": 28.651
+ },
+ {
+  "texto": "los",
+  "inicio": 28.684,
+  "fin": 28.751
+ },
+ {
+  "texto": "cinco",
+  "inicio": 28.818,
+  "fin": 28.951
+ },
+ {
+  "texto": "mil!",
+  "inicio": 29.018,
+  "fin": 29.309
+ }
+]

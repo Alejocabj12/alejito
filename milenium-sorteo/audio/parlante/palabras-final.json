@@ -1,0 +1,467 @@
+[
+ {
+  "texto": "¡Subile,",
+  "inicio": 0.0,
+  "fin": 0.479
+ },
+ {
+  "texto": "subile,",
+  "inicio": 0.547,
+  "fin": 0.883
+ },
+ {
+  "texto": "subile!",
+  "inicio": 0.95,
+  "fin": 1.384
+ },
+ {
+  "texto": "Juntada",
+  "inicio": 1.421,
+  "fin": 1.825
+ },
+ {
+  "texto": "en",
+  "inicio": 1.859,
+  "fin": 1.892
+ },
+ {
+  "texto": "lo",
+  "inicio": 1.96,
+  "fin": 2.027
+ },
+ {
+  "texto": "de",
+  "inicio": 2.061,
+  "fin": 2.094
+ },
+ {
+  "texto": "Agus.",
+  "inicio": 2.161,
+  "fin": 2.519
+ },
+ {
+  "texto": "La",
+  "inicio": 2.582,
+  "fin": 2.649
+ },
+ {
+  "texto": "cumbia",
+  "inicio": 2.75,
+  "fin": 3.019
+ },
+ {
+  "texto": "en",
+  "inicio": 3.053,
+  "fin": 3.087
+ },
+ {
+  "texto": "la",
+  "inicio": 3.154,
+  "fin": 3.188
+ },
+ {
+  "texto": "mejor",
+  "inicio": 3.221,
+  "fin": 3.558
+ },
+ {
+  "texto": "parte.",
+  "inicio": 3.625,
+  "fin": 4.073
+ },
+ {
+  "texto": "Y",
+  "inicio": 4.264,
+  "fin": 4.298
+ },
+ {
+  "texto": "el",
+  "inicio": 4.331,
+  "fin": 4.399
+ },
+ {
+  "texto": "parlantito",
+  "inicio": 4.466,
+  "fin": 4.87
+ },
+ {
+  "texto": "hace...",
+  "inicio": 4.937,
+  "fin": 5.404
+ },
+ {
+  "texto": "\"tu-tuuu\".",
+  "inicio": 5.404,
+  "fin": 6.182
+ },
+ {
+  "texto": "Batería",
+  "inicio": 6.393,
+  "fin": 6.585
+ },
+ {
+  "texto": "baja.",
+  "inicio": 6.653,
+  "fin": 6.989
+ },
+ {
+  "texto": "Silencio",
+  "inicio": 7.132,
+  "fin": 7.67
+ },
+ {
+  "texto": "total.",
+  "inicio": 7.738,
+  "fin": 8.12
+ },
+ {
+  "texto": "Todos",
+  "inicio": 8.15,
+  "fin": 8.352
+ },
+ {
+  "texto": "se",
+  "inicio": 8.385,
+  "fin": 8.419
+ },
+ {
+  "texto": "miran.",
+  "inicio": 8.486,
+  "fin": 8.776
+ },
+ {
+  "texto": "El",
+  "inicio": 9.243,
+  "fin": 9.378
+ },
+ {
+  "texto": "primo",
+  "inicio": 9.445,
+  "fin": 9.647
+ },
+ {
+  "texto": "la",
+  "inicio": 9.68,
+  "fin": 9.714
+ },
+ {
+  "texto": "sigue",
+  "inicio": 9.781,
+  "fin": 9.95
+ },
+ {
+  "texto": "con",
+  "inicio": 9.983,
+  "fin": 10.05
+ },
+ {
+  "texto": "la",
+  "inicio": 10.118,
+  "fin": 10.185
+ },
+ {
+  "texto": "boca:",
+  "inicio": 10.219,
+  "fin": 10.526
+ },
+ {
+  "texto": "\"chunchi,",
+  "inicio": 10.526,
+  "fin": 11.207
+ },
+ {
+  "texto": "chunchi\"...",
+  "inicio": 11.253,
+  "fin": 12.002
+ },
+ {
+  "texto": "Nadie",
+  "inicio": 12.136,
+  "fin": 12.405
+ },
+ {
+  "texto": "lo",
+  "inicio": 12.439,
+  "fin": 12.473
+ },
+ {
+  "texto": "acompaña.",
+  "inicio": 12.54,
+  "fin": 13.074
+ },
+ {
+  "texto": "En",
+  "inicio": 13.103,
+  "fin": 13.171
+ },
+ {
+  "texto": "eso",
+  "inicio": 13.238,
+  "fin": 13.44
+ },
+ {
+  "texto": "le",
+  "inicio": 13.574,
+  "fin": 13.642
+ },
+ {
+  "texto": "vibra",
+  "inicio": 13.709,
+  "fin": 13.911
+ },
+ {
+  "texto": "el",
+  "inicio": 13.944,
+  "fin": 13.978
+ },
+ {
+  "texto": "celu",
+  "inicio": 14.045,
+  "fin": 14.247
+ },
+ {
+  "texto": "a",
+  "inicio": 14.281,
+  "fin": 14.315
+ },
+ {
+  "texto": "Agus:",
+  "inicio": 14.382,
+  "fin": 14.693
+ },
+ {
+  "texto": "mega",
+  "inicio": 14.828,
+  "fin": 15.029
+ },
+ {
+  "texto": "sorteo",
+  "inicio": 15.097,
+  "fin": 15.366
+ },
+ {
+  "texto": "en",
+  "inicio": 15.433,
+  "fin": 15.5
+ },
+ {
+  "texto": "Milenium.",
+  "inicio": 15.534,
+  "fin": 15.984
+ },
+ {
+  "texto": "¡Un",
+  "inicio": 16.021,
+  "fin": 16.098
+ },
+ {
+  "texto": "parlante!",
+  "inicio": 16.165,
+  "fin": 16.808
+ },
+ {
+  "texto": "Y",
+  "inicio": 16.808,
+  "fin": 16.863
+ },
+ {
+  "texto": "sale",
+  "inicio": 16.93,
+  "fin": 17.132
+ },
+ {
+  "texto": "con",
+  "inicio": 17.199,
+  "fin": 17.334
+ },
+ {
+  "texto": "toda",
+  "inicio": 17.426,
+  "fin": 17.561
+ },
+ {
+  "texto": "la",
+  "inicio": 17.628,
+  "fin": 17.696
+ },
+ {
+  "texto": "juntada",
+  "inicio": 17.729,
+  "fin": 18.032
+ },
+ {
+  "texto": "atrás,",
+  "inicio": 18.133,
+  "fin": 18.436
+ },
+ {
+  "texto": "en",
+  "inicio": 18.469,
+  "fin": 18.503
+ },
+ {
+  "texto": "trencito,",
+  "inicio": 18.57,
+  "fin": 19.121
+ },
+ {
+  "texto": "hasta",
+  "inicio": 19.151,
+  "fin": 19.319
+ },
+ {
+  "texto": "Arieta",
+  "inicio": 19.352,
+  "fin": 19.655
+ },
+ {
+  "texto": "y",
+  "inicio": 19.678,
+  "fin": 19.7
+ },
+ {
+  "texto": "Triunvirato.",
+  "inicio": 19.722,
+  "fin": 20.336
+ },
+ {
+  "texto": "Medialunas",
+  "inicio": 20.404,
+  "fin": 20.807
+ },
+ {
+  "texto": "para",
+  "inicio": 20.875,
+  "fin": 21.009
+ },
+ {
+  "texto": "todos,",
+  "inicio": 21.077,
+  "fin": 21.442
+ },
+ {
+  "texto": "el",
+  "inicio": 21.497,
+  "fin": 21.564
+ },
+ {
+  "texto": "cupón...",
+  "inicio": 21.632,
+  "fin": 22.061
+ },
+ {
+  "texto": "Listo:",
+  "inicio": 22.309,
+  "fin": 22.557
+ },
+ {
+  "texto": "ya",
+  "inicio": 22.624,
+  "fin": 22.691
+ },
+ {
+  "texto": "estoy",
+  "inicio": 22.759,
+  "fin": 22.893
+ },
+ {
+  "texto": "participando.",
+  "inicio": 22.994,
+  "fin": 23.566
+ },
+ {
+  "texto": "La",
+  "inicio": 23.709,
+  "fin": 23.776
+ },
+ {
+  "texto": "próxima,",
+  "inicio": 23.844,
+  "fin": 24.348
+ },
+ {
+  "texto": "la",
+  "inicio": 24.415,
+  "fin": 24.483
+ },
+ {
+  "texto": "cumbia",
+  "inicio": 24.546,
+  "fin": 24.861
+ },
+ {
+  "texto": "no",
+  "inicio": 24.996,
+  "fin": 25.063
+ },
+ {
+  "texto": "para.",
+  "inicio": 25.198,
+  "fin": 25.5
+ },
+ {
+  "texto": "Sábado",
+  "inicio": 25.568,
+  "fin": 25.837
+ },
+ {
+  "texto": "veintiséis,",
+  "inicio": 25.87,
+  "fin": 26.51
+ },
+ {
+  "texto": "dieciocho",
+  "inicio": 26.611,
+  "fin": 26.947
+ },
+ {
+  "texto": "y",
+  "inicio": 26.981,
+  "fin": 27.048
+ },
+ {
+  "texto": "treinta.",
+  "inicio": 27.115,
+  "fin": 27.464
+ },
+ {
+  "texto": "¡Y",
+  "inicio": 27.464,
+  "fin": 27.502
+ },
+ {
+  "texto": "seguinos,",
+  "inicio": 27.569,
+  "fin": 28.108
+ },
+ {
+  "texto": "que",
+  "inicio": 28.141,
+  "fin": 28.175
+ },
+ {
+  "texto": "llegamos",
+  "inicio": 28.242,
+  "fin": 28.579
+ },
+ {
+  "texto": "a",
+  "inicio": 28.601,
+  "fin": 28.623
+ },
+ {
+  "texto": "los",
+  "inicio": 28.646,
+  "fin": 28.713
+ },
+ {
+  "texto": "cinco",
+  "inicio": 28.78,
+  "fin": 28.915
+ },
+ {
+  "texto": "mil!",
+  "inicio": 28.982,
+  "fin": 29.302
+ }
+]

@@ -1,0 +1,452 @@
+[
+ {
+  "texto": "¿Cuarenta",
+  "inicio": 0.0,
+  "fin": 0.372
+ },
+ {
+  "texto": "y",
+  "inicio": 0.406,
+  "fin": 0.44
+ },
+ {
+  "texto": "uno",
+  "inicio": 0.473,
+  "fin": 0.541
+ },
+ {
+  "texto": "a",
+  "inicio": 0.609,
+  "fin": 0.676
+ },
+ {
+  "texto": "la",
+  "inicio": 0.71,
+  "fin": 0.744
+ },
+ {
+  "texto": "sombra?",
+  "inicio": 0.811,
+  "fin": 1.285
+ },
+ {
+  "texto": "Gustavo",
+  "inicio": 1.834,
+  "fin": 2.172
+ },
+ {
+  "texto": "ni",
+  "inicio": 2.24,
+  "fin": 2.375
+ },
+ {
+  "texto": "sombra",
+  "inicio": 2.443,
+  "fin": 2.781
+ },
+ {
+  "texto": "tiene.",
+  "inicio": 2.849,
+  "fin": 3.166
+ },
+ {
+  "texto": "Su",
+  "inicio": 3.254,
+  "fin": 3.322
+ },
+ {
+  "texto": "única",
+  "inicio": 3.39,
+  "fin": 3.525
+ },
+ {
+  "texto": "esperanza:",
+  "inicio": 3.593,
+  "fin": 4.159
+ },
+ {
+  "texto": "el",
+  "inicio": 4.193,
+  "fin": 4.227
+ },
+ {
+  "texto": "ventilador.",
+  "inicio": 4.294,
+  "fin": 4.835
+ },
+ {
+  "texto": "Gira...",
+  "inicio": 4.97,
+  "fin": 5.596
+ },
+ {
+  "texto": "gira",
+  "inicio": 5.63,
+  "fin": 5.799
+ },
+ {
+  "texto": "más",
+  "inicio": 5.833,
+  "fin": 5.934
+ },
+ {
+  "texto": "despacito...",
+  "inicio": 6.002,
+  "fin": 6.822
+ },
+ {
+  "texto": "y",
+  "inicio": 6.855,
+  "fin": 6.889
+ },
+ {
+  "texto": "se",
+  "inicio": 6.957,
+  "fin": 7.025
+ },
+ {
+  "texto": "va.",
+  "inicio": 7.092,
+  "fin": 7.295
+ },
+ {
+  "texto": "Y",
+  "inicio": 7.396,
+  "fin": 7.464
+ },
+ {
+  "texto": "Gustavo",
+  "inicio": 7.498,
+  "fin": 7.912
+ },
+ {
+  "texto": "se",
+  "inicio": 8.064,
+  "fin": 8.199
+ },
+ {
+  "texto": "derrite.",
+  "inicio": 8.233,
+  "fin": 8.715
+ },
+ {
+  "texto": "Literal.",
+  "inicio": 8.867,
+  "fin": 9.408
+ },
+ {
+  "texto": "Queda",
+  "inicio": 9.882,
+  "fin": 10.017
+ },
+ {
+  "texto": "un",
+  "inicio": 10.051,
+  "fin": 10.085
+ },
+ {
+  "texto": "charquito",
+  "inicio": 10.152,
+  "fin": 10.49
+ },
+ {
+  "texto": "con",
+  "inicio": 10.558,
+  "fin": 10.626
+ },
+ {
+  "texto": "ojotas...",
+  "inicio": 10.693,
+  "fin": 11.2
+ },
+ {
+  "texto": "y",
+  "inicio": 11.234,
+  "fin": 11.268
+ },
+ {
+  "texto": "el",
+  "inicio": 11.302,
+  "fin": 11.336
+ },
+ {
+  "texto": "perro",
+  "inicio": 11.403,
+  "fin": 11.606
+ },
+ {
+  "texto": "se",
+  "inicio": 11.64,
+  "fin": 11.674
+ },
+ {
+  "texto": "acuesta",
+  "inicio": 11.741,
+  "fin": 11.944
+ },
+ {
+  "texto": "encima.",
+  "inicio": 12.046,
+  "fin": 12.485
+ },
+ {
+  "texto": "Hasta",
+  "inicio": 12.654,
+  "fin": 12.857
+ },
+ {
+  "texto": "que",
+  "inicio": 12.925,
+  "fin": 12.959
+ },
+ {
+  "texto": "le",
+  "inicio": 12.992,
+  "fin": 13.06
+ },
+ {
+  "texto": "vibra",
+  "inicio": 13.094,
+  "fin": 13.263
+ },
+ {
+  "texto": "el",
+  "inicio": 13.297,
+  "fin": 13.331
+ },
+ {
+  "texto": "celu:",
+  "inicio": 13.398,
+  "fin": 13.787
+ },
+ {
+  "texto": "mega",
+  "inicio": 13.922,
+  "fin": 14.125
+ },
+ {
+  "texto": "sorteo",
+  "inicio": 14.193,
+  "fin": 14.531
+ },
+ {
+  "texto": "en",
+  "inicio": 14.565,
+  "fin": 14.598
+ },
+ {
+  "texto": "Milenium.",
+  "inicio": 14.632,
+  "fin": 15.118
+ },
+ {
+  "texto": "¡Un",
+  "inicio": 15.202,
+  "fin": 15.241
+ },
+ {
+  "texto": "aire",
+  "inicio": 15.342,
+  "fin": 15.444
+ },
+ {
+  "texto": "acondicionado",
+  "inicio": 15.478,
+  "fin": 15.985
+ },
+ {
+  "texto": "portátil!",
+  "inicio": 16.052,
+  "fin": 16.661
+ },
+ {
+  "texto": "El",
+  "inicio": 16.678,
+  "fin": 16.746
+ },
+ {
+  "texto": "charquito",
+  "inicio": 16.813,
+  "fin": 17.151
+ },
+ {
+  "texto": "se",
+  "inicio": 17.219,
+  "fin": 17.287
+ },
+ {
+  "texto": "rearma",
+  "inicio": 17.354,
+  "fin": 17.692
+ },
+ {
+  "texto": "de",
+  "inicio": 17.726,
+  "fin": 17.76
+ },
+ {
+  "texto": "golpe...",
+  "inicio": 17.828,
+  "fin": 18.161
+ },
+ {
+  "texto": "y",
+  "inicio": 18.183,
+  "fin": 18.216
+ },
+ {
+  "texto": "sale,",
+  "inicio": 18.284,
+  "fin": 18.631
+ },
+ {
+  "texto": "dejando",
+  "inicio": 18.698,
+  "fin": 18.969
+ },
+ {
+  "texto": "huellitas",
+  "inicio": 19.003,
+  "fin": 19.307
+ },
+ {
+  "texto": "mojadas",
+  "inicio": 19.374,
+  "fin": 19.713
+ },
+ {
+  "texto": "hasta",
+  "inicio": 19.78,
+  "fin": 19.915
+ },
+ {
+  "texto": "Arieta",
+  "inicio": 19.949,
+  "fin": 20.254
+ },
+ {
+  "texto": "y",
+  "inicio": 20.276,
+  "fin": 20.298
+ },
+ {
+  "texto": "Triunvirato.",
+  "inicio": 20.321,
+  "fin": 20.917
+ },
+ {
+  "texto": "Unas",
+  "inicio": 20.997,
+  "fin": 21.133
+ },
+ {
+  "texto": "facturas,",
+  "inicio": 21.234,
+  "fin": 21.754
+ },
+ {
+  "texto": "el",
+  "inicio": 21.775,
+  "fin": 21.809
+ },
+ {
+  "texto": "cupón...",
+  "inicio": 21.877,
+  "fin": 22.418
+ },
+ {
+  "texto": "Listo:",
+  "inicio": 22.485,
+  "fin": 22.866
+ },
+ {
+  "texto": "ya",
+  "inicio": 22.899,
+  "fin": 22.933
+ },
+ {
+  "texto": "estoy",
+  "inicio": 23.001,
+  "fin": 23.136
+ },
+ {
+  "texto": "participando.",
+  "inicio": 23.204,
+  "fin": 23.812
+ },
+ {
+  "texto": "Ventilador...",
+  "inicio": 24.054,
+  "fin": 24.582
+ },
+ {
+  "texto": "estás",
+  "inicio": 24.683,
+  "fin": 24.818
+ },
+ {
+  "texto": "despedido.",
+  "inicio": 24.92,
+  "fin": 25.406
+ },
+ {
+  "texto": "Sábado",
+  "inicio": 25.562,
+  "fin": 25.833
+ },
+ {
+  "texto": "veintiséis,",
+  "inicio": 25.866,
+  "fin": 26.475
+ },
+ {
+  "texto": "dieciocho",
+  "inicio": 26.576,
+  "fin": 26.915
+ },
+ {
+  "texto": "y",
+  "inicio": 26.948,
+  "fin": 27.016
+ },
+ {
+  "texto": "treinta.",
+  "inicio": 27.084,
+  "fin": 27.43
+ },
+ {
+  "texto": "¡Seguinos,",
+  "inicio": 27.475,
+  "fin": 27.971
+ },
+ {
+  "texto": "que",
+  "inicio": 28.005,
+  "fin": 28.039
+ },
+ {
+  "texto": "ya",
+  "inicio": 28.14,
+  "fin": 28.242
+ },
+ {
+  "texto": "casi",
+  "inicio": 28.276,
+  "fin": 28.512
+ },
+ {
+  "texto": "somos",
+  "inicio": 28.58,
+  "fin": 28.715
+ },
+ {
+  "texto": "cinco",
+  "inicio": 28.783,
+  "fin": 28.918
+ },
+ {
+  "texto": "mil!",
+  "inicio": 28.986,
+  "fin": 29.298
+ }
+]
